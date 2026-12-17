@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:31:52.927655+00:00",
+  "updated_at": "2026-12-17T19:35:30.789539+00:00",
   "provider": "SerpApi Google Flights",
   "environment": "production",
   "departure": "SEA",
@@ -7,626 +7,1071 @@
   "trip_type": "round-trip",
   "budget_usd": null,
   "searched_destinations": [
-    "HND",
-    "ICN",
-    "TPE",
-    "BKK",
-    "SIN",
-    "MNL",
-    "SYD"
+    "AKL",
+    "DXB",
+    "DEL",
+    "LIM",
+    "BOG",
+    "SJO",
+    "GUA"
   ],
   "requests_attempted": 7,
-  "errors_count": 2,
+  "errors_count": 0,
   "offers": [
     {
-      "departure": "2027-02-09",
-      "return": "2027-02-14",
-      "destination": "MNL",
+      "departure": "2027-02-02",
+      "return": "2027-02-07",
+      "destination": "BOG",
       "calendar_days": 6,
-      "price_usd": 832.0,
-      "carriers": [
-        "Cathay Pacific"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20MNL%202027-02-09%202027-02-14"
-    },
-    {
-      "departure": "2027-02-09",
-      "return": "2027-02-14",
-      "destination": "MNL",
-      "calendar_days": 6,
-      "price_usd": 915.0,
-      "carriers": [
-        "Cathay Pacific"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20MNL%202027-02-09%202027-02-14"
-    },
-    {
-      "departure": "2027-01-13",
-      "return": "2027-01-15",
-      "destination": "TPE",
-      "calendar_days": 3,
-      "price_usd": 924.0,
+      "price_usd": 569.0,
       "carriers": [
         "Delta"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20TPE%202027-01-13%202027-01-15"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BOG%202027-02-02%202027-02-07"
     },
     {
-      "departure": "2027-03-06",
-      "return": "2027-03-12",
-      "destination": "HND",
-      "calendar_days": 7,
-      "price_usd": 932.0,
+      "departure": "2027-02-02",
+      "return": "2027-02-07",
+      "destination": "BOG",
+      "calendar_days": 6,
+      "price_usd": 569.0,
+      "carriers": [
+        "Delta"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BOG%202027-02-02%202027-02-07"
+    },
+    {
+      "departure": "2027-02-02",
+      "return": "2027-02-07",
+      "destination": "BOG",
+      "calendar_days": 6,
+      "price_usd": 591.0,
+      "carriers": [
+        "American"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BOG%202027-02-02%202027-02-07"
+    },
+    {
+      "departure": "2027-02-02",
+      "return": "2027-02-07",
+      "destination": "BOG",
+      "calendar_days": 6,
+      "price_usd": 591.0,
       "carriers": [
         "United"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20HND%202027-03-06%202027-03-12"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BOG%202027-02-02%202027-02-07"
     },
     {
-      "departure": "2027-02-09",
-      "return": "2027-02-14",
-      "destination": "MNL",
+      "departure": "2027-02-02",
+      "return": "2027-02-07",
+      "destination": "BOG",
       "calendar_days": 6,
-      "price_usd": 950.0,
+      "price_usd": 591.0,
+      "carriers": [
+        "United"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BOG%202027-02-02%202027-02-07"
+    },
+    {
+      "departure": "2027-02-02",
+      "return": "2027-02-07",
+      "destination": "BOG",
+      "calendar_days": 6,
+      "price_usd": 591.0,
+      "carriers": [
+        "American"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BOG%202027-02-02%202027-02-07"
+    },
+    {
+      "departure": "2027-02-02",
+      "return": "2027-02-07",
+      "destination": "BOG",
+      "calendar_days": 6,
+      "price_usd": 591.0,
+      "carriers": [
+        "United"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BOG%202027-02-02%202027-02-07"
+    },
+    {
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "destination": "SJO",
+      "calendar_days": 7,
+      "price_usd": 635.0,
+      "carriers": [
+        "American"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20SJO%202027-02-11%202027-02-17"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 663.0,
+      "carriers": [
+        "American"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 707.0,
+      "carriers": [
+        "Alaska"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 707.0,
+      "carriers": [
+        "Alaska"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 707.0,
+      "carriers": [
+        "Alaska"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 723.0,
+      "carriers": [
+        "United"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 723.0,
+      "carriers": [
+        "United"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 723.0,
+      "carriers": [
+        "American"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 732.0,
+      "carriers": [
+        "Alaska"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 732.0,
+      "carriers": [
+        "Alaska"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "destination": "SJO",
+      "calendar_days": 7,
+      "price_usd": 740.0,
+      "carriers": [
+        "American"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20SJO%202027-02-11%202027-02-17"
+    },
+    {
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "destination": "SJO",
+      "calendar_days": 7,
+      "price_usd": 740.0,
+      "carriers": [
+        "American"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20SJO%202027-02-11%202027-02-17"
+    },
+    {
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "destination": "SJO",
+      "calendar_days": 7,
+      "price_usd": 754.0,
+      "carriers": [
+        "Alaska",
+        "Avianca"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20SJO%202027-02-11%202027-02-17"
+    },
+    {
+      "departure": "2027-03-08",
+      "return": "2027-03-15",
+      "destination": "AKL",
+      "calendar_days": 8,
+      "price_usd": 805.0,
+      "carriers": [
+        "United"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20AKL%202027-03-08%202027-03-15"
+    },
+    {
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "destination": "SJO",
+      "calendar_days": 7,
+      "price_usd": 808.0,
+      "carriers": [
+        "United"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20SJO%202027-02-11%202027-02-17"
+    },
+    {
+      "departure": "2027-02-02",
+      "return": "2027-02-07",
+      "destination": "BOG",
+      "calendar_days": 6,
+      "price_usd": 816.0,
+      "carriers": [
+        "Alaska",
+        "American"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BOG%202027-02-02%202027-02-07"
+    },
+    {
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "destination": "SJO",
+      "calendar_days": 7,
+      "price_usd": 816.0,
+      "carriers": [
+        "American"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20SJO%202027-02-11%202027-02-17"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 824.0,
+      "carriers": [
+        "Alaska",
+        "Avianca"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "destination": "LIM",
+      "calendar_days": 5,
+      "price_usd": 859.0,
+      "carriers": [
+        "Aeromexico"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
+    },
+    {
+      "departure": "2027-03-08",
+      "return": "2027-03-15",
+      "destination": "AKL",
+      "calendar_days": 8,
+      "price_usd": 882.0,
+      "carriers": [
+        "Air Canada"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20AKL%202027-03-08%202027-03-15"
+    },
+    {
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "destination": "SJO",
+      "calendar_days": 7,
+      "price_usd": 891.0,
+      "carriers": [
+        "United"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20SJO%202027-02-11%202027-02-17"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 898.0,
+      "carriers": [
+        "Alaska",
+        "American"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 922.0,
+      "carriers": [
+        "Delta"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "destination": "SJO",
+      "calendar_days": 7,
+      "price_usd": 935.0,
+      "carriers": [
+        "United"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20SJO%202027-02-11%202027-02-17"
+    },
+    {
+      "departure": "2027-03-08",
+      "return": "2027-03-15",
+      "destination": "AKL",
+      "calendar_days": 8,
+      "price_usd": 945.0,
+      "carriers": [
+        "Air New Zealand",
+        "Alaska"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20AKL%202027-03-08%202027-03-15"
+    },
+    {
+      "departure": "2027-03-08",
+      "return": "2027-03-15",
+      "destination": "AKL",
+      "calendar_days": 8,
+      "price_usd": 945.0,
+      "carriers": [
+        "Air New Zealand",
+        "United"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20AKL%202027-03-08%202027-03-15"
+    },
+    {
+      "departure": "2027-03-08",
+      "return": "2027-03-15",
+      "destination": "AKL",
+      "calendar_days": 8,
+      "price_usd": 945.0,
+      "carriers": [
+        "Air New Zealand",
+        "United"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20AKL%202027-03-08%202027-03-15"
+    },
+    {
+      "departure": "2027-03-08",
+      "return": "2027-03-15",
+      "destination": "AKL",
+      "calendar_days": 8,
+      "price_usd": 945.0,
+      "carriers": [
+        "Air New Zealand",
+        "Alaska"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20AKL%202027-03-08%202027-03-15"
+    },
+    {
+      "departure": "2027-03-08",
+      "return": "2027-03-15",
+      "destination": "AKL",
+      "calendar_days": 8,
+      "price_usd": 945.0,
+      "carriers": [
+        "Alaska",
+        "United"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20AKL%202027-03-08%202027-03-15"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 985.0,
+      "carriers": [
+        "Aeromexico"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "destination": "LIM",
+      "calendar_days": 5,
+      "price_usd": 994.0,
+      "carriers": [
+        "Air Canada"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
+    },
+    {
+      "departure": "2027-02-02",
+      "return": "2027-02-07",
+      "destination": "BOG",
+      "calendar_days": 6,
+      "price_usd": 1016.0,
+      "carriers": [
+        "Alaska",
+        "American"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BOG%202027-02-02%202027-02-07"
+    },
+    {
+      "departure": "2027-02-20",
+      "return": "2027-02-27",
+      "destination": "GUA",
+      "calendar_days": 8,
+      "price_usd": 1037.0,
+      "carriers": [
+        "Avianca",
+        "United"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20GUA%202027-02-20%202027-02-27"
+    },
+    {
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "destination": "SJO",
+      "calendar_days": 7,
+      "price_usd": 1049.0,
+      "carriers": [
+        "Alaska"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20SJO%202027-02-11%202027-02-17"
+    },
+    {
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "destination": "SJO",
+      "calendar_days": 7,
+      "price_usd": 1123.0,
+      "carriers": [
+        "Alaska"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20SJO%202027-02-11%202027-02-17"
+    },
+    {
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "destination": "LIM",
+      "calendar_days": 5,
+      "price_usd": 1215.0,
+      "carriers": [
+        "Alaska",
+        "LATAM"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
+    },
+    {
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "destination": "LIM",
+      "calendar_days": 5,
+      "price_usd": 1225.0,
+      "carriers": [
+        "Delta"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
+    },
+    {
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "destination": "LIM",
+      "calendar_days": 5,
+      "price_usd": 1282.0,
       "carriers": [
         "Delta",
-        "Korean Air"
+        "LATAM"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20MNL%202027-02-09%202027-02-14"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
     },
     {
-      "departure": "2027-02-09",
-      "return": "2027-02-14",
-      "destination": "MNL",
-      "calendar_days": 6,
-      "price_usd": 952.0,
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "destination": "LIM",
+      "calendar_days": 5,
+      "price_usd": 1282.0,
       "carriers": [
-        "Korean Air"
+        "American"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20MNL%202027-02-09%202027-02-14"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
     },
     {
-      "departure": "2027-02-09",
-      "return": "2027-02-14",
-      "destination": "MNL",
-      "calendar_days": 6,
-      "price_usd": 952.0,
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "destination": "LIM",
+      "calendar_days": 5,
+      "price_usd": 1282.0,
       "carriers": [
-        "Korean Air"
+        "United"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20MNL%202027-02-09%202027-02-14"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
     },
     {
-      "departure": "2027-03-06",
-      "return": "2027-03-12",
-      "destination": "HND",
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "destination": "LIM",
+      "calendar_days": 5,
+      "price_usd": 1286.0,
+      "carriers": [
+        "American"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
+    },
+    {
+      "departure": "2027-03-08",
+      "return": "2027-03-15",
+      "destination": "AKL",
+      "calendar_days": 8,
+      "price_usd": 1295.0,
+      "carriers": [
+        "Air New Zealand",
+        "Alaska"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20AKL%202027-03-08%202027-03-15"
+    },
+    {
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "destination": "SJO",
       "calendar_days": 7,
-      "price_usd": 957.0,
+      "price_usd": 1299.0,
       "carriers": [
-        "ANA"
+        "Air Canada"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20HND%202027-03-06%202027-03-12"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20SJO%202027-02-11%202027-02-17"
     },
     {
-      "departure": "2027-03-06",
-      "return": "2027-03-12",
-      "destination": "HND",
-      "calendar_days": 7,
-      "price_usd": 966.0,
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "destination": "LIM",
+      "calendar_days": 5,
+      "price_usd": 1322.0,
       "carriers": [
-        "Korean Air"
+        "United"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20HND%202027-03-06%202027-03-12"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
     },
     {
-      "departure": "2027-02-09",
-      "return": "2027-02-14",
-      "destination": "MNL",
-      "calendar_days": 6,
-      "price_usd": 978.0,
-      "carriers": [
-        "EVA Air"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20MNL%202027-02-09%202027-02-14"
-    },
-    {
-      "departure": "2027-01-22",
-      "return": "2027-01-25",
-      "destination": "BKK",
-      "calendar_days": 4,
-      "price_usd": 979.0,
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "destination": "LIM",
+      "calendar_days": 5,
+      "price_usd": 1322.0,
       "carriers": [
         "Delta",
-        "Korean Air"
+        "LATAM"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BKK%202027-01-22%202027-01-25"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
     },
     {
-      "departure": "2027-01-22",
-      "return": "2027-01-25",
-      "destination": "BKK",
-      "calendar_days": 4,
-      "price_usd": 983.0,
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "destination": "LIM",
+      "calendar_days": 5,
+      "price_usd": 1322.0,
       "carriers": [
-        "Korean Air"
+        "Delta"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BKK%202027-01-22%202027-01-25"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
     },
     {
-      "departure": "2027-01-22",
-      "return": "2027-01-25",
-      "destination": "BKK",
-      "calendar_days": 4,
-      "price_usd": 983.0,
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "destination": "LIM",
+      "calendar_days": 5,
+      "price_usd": 1322.0,
       "carriers": [
-        "Korean Air"
+        "Delta"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BKK%202027-01-22%202027-01-25"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
     },
     {
-      "departure": "2027-03-06",
-      "return": "2027-03-12",
-      "destination": "HND",
+      "departure": "2027-03-08",
+      "return": "2027-03-15",
+      "destination": "AKL",
+      "calendar_days": 8,
+      "price_usd": 1332.0,
+      "carriers": [
+        "Cathay Pacific"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20AKL%202027-03-08%202027-03-15"
+    },
+    {
+      "departure": "2027-03-08",
+      "return": "2027-03-15",
+      "destination": "AKL",
+      "calendar_days": 8,
+      "price_usd": 1353.0,
+      "carriers": [
+        "Delta"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20AKL%202027-03-08%202027-03-15"
+    },
+    {
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "destination": "LIM",
+      "calendar_days": 5,
+      "price_usd": 1355.0,
+      "carriers": [
+        "Alaska",
+        "LATAM"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
+    },
+    {
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "destination": "SJO",
       "calendar_days": 7,
-      "price_usd": 997.0,
+      "price_usd": 1368.0,
       "carriers": [
-        "Korean Air"
+        "Alaska",
+        "American"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20HND%202027-03-06%202027-03-12"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20SJO%202027-02-11%202027-02-17"
     },
     {
-      "departure": "2027-02-09",
-      "return": "2027-02-14",
-      "destination": "MNL",
-      "calendar_days": 6,
-      "price_usd": 1006.0,
+      "departure": "2027-01-06",
+      "return": "2027-01-08",
+      "destination": "DXB",
+      "calendar_days": 3,
+      "price_usd": 1449.0,
       "carriers": [
-        "China Airlines"
+        "Turkish Airlines"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20MNL%202027-02-09%202027-02-14"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DXB%202027-01-06%202027-01-08"
     },
     {
-      "departure": "2027-01-22",
-      "return": "2027-01-25",
-      "destination": "BKK",
+      "departure": "2027-01-15",
+      "return": "2027-01-18",
+      "destination": "DEL",
       "calendar_days": 4,
-      "price_usd": 1019.0,
+      "price_usd": 1527.0,
       "carriers": [
-        "China Airlines"
+        "Lufthansa"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BKK%202027-01-22%202027-01-25"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DEL%202027-01-15%202027-01-18"
     },
     {
-      "departure": "2027-03-06",
-      "return": "2027-03-12",
-      "destination": "HND",
+      "departure": "2027-01-15",
+      "return": "2027-01-18",
+      "destination": "DEL",
+      "calendar_days": 4,
+      "price_usd": 1596.0,
+      "carriers": [
+        "Qatar Airways",
+        "SriLankan"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DEL%202027-01-15%202027-01-18"
+    },
+    {
+      "departure": "2027-02-11",
+      "return": "2027-02-17",
+      "destination": "SJO",
       "calendar_days": 7,
-      "price_usd": 1021.0,
+      "price_usd": 1662.0,
       "carriers": [
-        "ANA",
-        "United"
+        "Aeromexico"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20HND%202027-03-06%202027-03-12"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20SJO%202027-02-11%202027-02-17"
     },
     {
-      "departure": "2027-01-13",
-      "return": "2027-01-15",
-      "destination": "TPE",
-      "calendar_days": 3,
-      "price_usd": 1042.0,
-      "carriers": [
-        "Alaska",
-        "EVA Air"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20TPE%202027-01-13%202027-01-15"
-    },
-    {
-      "departure": "2027-01-13",
-      "return": "2027-01-15",
-      "destination": "TPE",
-      "calendar_days": 3,
-      "price_usd": 1060.0,
-      "carriers": [
-        "United"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20TPE%202027-01-13%202027-01-15"
-    },
-    {
-      "departure": "2027-01-22",
-      "return": "2027-01-25",
-      "destination": "BKK",
+      "departure": "2027-01-15",
+      "return": "2027-01-18",
+      "destination": "DEL",
       "calendar_days": 4,
-      "price_usd": 1060.0,
+      "price_usd": 1714.0,
       "carriers": [
+        "Air India",
         "EVA Air"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BKK%202027-01-22%202027-01-25"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DEL%202027-01-15%202027-01-18"
     },
     {
-      "departure": "2027-03-06",
-      "return": "2027-03-12",
-      "destination": "HND",
-      "calendar_days": 7,
-      "price_usd": 1063.0,
-      "carriers": [
-        "United"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20HND%202027-03-06%202027-03-12"
-    },
-    {
-      "departure": "2027-02-09",
-      "return": "2027-02-14",
-      "destination": "MNL",
-      "calendar_days": 6,
-      "price_usd": 1079.0,
-      "carriers": [
-        "EVA Air"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20MNL%202027-02-09%202027-02-14"
-    },
-    {
-      "departure": "2027-02-09",
-      "return": "2027-02-14",
-      "destination": "MNL",
-      "calendar_days": 6,
-      "price_usd": 1087.0,
-      "carriers": [
-        "United"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20MNL%202027-02-09%202027-02-14"
-    },
-    {
-      "departure": "2027-01-22",
-      "return": "2027-01-25",
-      "destination": "BKK",
+      "departure": "2027-01-15",
+      "return": "2027-01-18",
+      "destination": "DEL",
       "calendar_days": 4,
-      "price_usd": 1093.0,
+      "price_usd": 1714.0,
       "carriers": [
-        "Delta",
-        "Korean Air"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BKK%202027-01-22%202027-01-25"
-    },
-    {
-      "departure": "2027-01-13",
-      "return": "2027-01-15",
-      "destination": "TPE",
-      "calendar_days": 3,
-      "price_usd": 1104.0,
-      "carriers": [
-        "Alaska",
+        "Air India",
         "EVA Air"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20TPE%202027-01-13%202027-01-15"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DEL%202027-01-15%202027-01-18"
     },
     {
-      "departure": "2027-01-13",
-      "return": "2027-01-15",
-      "destination": "TPE",
-      "calendar_days": 3,
-      "price_usd": 1107.0,
-      "carriers": [
-        "EVA Air"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20TPE%202027-01-13%202027-01-15"
-    },
-    {
-      "departure": "2027-01-13",
-      "return": "2027-01-15",
-      "destination": "TPE",
-      "calendar_days": 3,
-      "price_usd": 1107.0,
-      "carriers": [
-        "Alaska",
-        "EVA Air"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20TPE%202027-01-13%202027-01-15"
-    },
-    {
-      "departure": "2027-01-13",
-      "return": "2027-01-15",
-      "destination": "TPE",
-      "calendar_days": 3,
-      "price_usd": 1118.0,
-      "carriers": [
-        "Alaska",
-        "EVA Air"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20TPE%202027-01-13%202027-01-15"
-    },
-    {
-      "departure": "2027-01-22",
-      "return": "2027-01-25",
-      "destination": "BKK",
+      "departure": "2027-01-15",
+      "return": "2027-01-18",
+      "destination": "DEL",
       "calendar_days": 4,
-      "price_usd": 1122.0,
+      "price_usd": 1714.0,
+      "carriers": [
+        "Air India",
+        "EVA Air"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DEL%202027-01-15%202027-01-18"
+    },
+    {
+      "departure": "2027-01-15",
+      "return": "2027-01-18",
+      "destination": "DEL",
+      "calendar_days": 4,
+      "price_usd": 1714.0,
+      "carriers": [
+        "Air India",
+        "EVA Air"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DEL%202027-01-15%202027-01-18"
+    },
+    {
+      "departure": "2027-01-06",
+      "return": "2027-01-08",
+      "destination": "DXB",
+      "calendar_days": 3,
+      "price_usd": 1718.0,
       "carriers": [
         "Qatar Airways"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BKK%202027-01-22%202027-01-25"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DXB%202027-01-06%202027-01-08"
     },
     {
-      "departure": "2027-01-22",
-      "return": "2027-01-25",
-      "destination": "BKK",
+      "departure": "2027-01-15",
+      "return": "2027-01-18",
+      "destination": "DEL",
       "calendar_days": 4,
-      "price_usd": 1123.0,
+      "price_usd": 1803.0,
       "carriers": [
-        "EVA Air"
+        "ANA"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BKK%202027-01-22%202027-01-25"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DEL%202027-01-15%202027-01-18"
     },
     {
-      "departure": "2027-01-22",
-      "return": "2027-01-25",
-      "destination": "BKK",
+      "departure": "2027-03-08",
+      "return": "2027-03-15",
+      "destination": "AKL",
+      "calendar_days": 8,
+      "price_usd": 1815.0,
+      "carriers": [
+        "American"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20AKL%202027-03-08%202027-03-15"
+    },
+    {
+      "departure": "2027-01-15",
+      "return": "2027-01-18",
+      "destination": "DEL",
       "calendar_days": 4,
-      "price_usd": 1147.0,
+      "price_usd": 1998.0,
       "carriers": [
-        "Korean Air"
+        "IndiGo",
+        "Turkish Airlines"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BKK%202027-01-22%202027-01-25"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DEL%202027-01-15%202027-01-18"
     },
     {
-      "departure": "2027-01-13",
-      "return": "2027-01-15",
-      "destination": "TPE",
-      "calendar_days": 3,
-      "price_usd": 1177.0,
-      "carriers": [
-        "STARLUX Airlines"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20TPE%202027-01-13%202027-01-15"
-    },
-    {
-      "departure": "2027-03-06",
-      "return": "2027-03-12",
-      "destination": "HND",
-      "calendar_days": 7,
-      "price_usd": 1179.0,
-      "carriers": [
-        "ANA",
-        "United"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20HND%202027-03-06%202027-03-12"
-    },
-    {
-      "departure": "2027-03-06",
-      "return": "2027-03-12",
-      "destination": "HND",
-      "calendar_days": 7,
-      "price_usd": 1255.0,
-      "carriers": [
-        "United"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20HND%202027-03-06%202027-03-12"
-    },
-    {
-      "departure": "2027-01-13",
-      "return": "2027-01-15",
-      "destination": "TPE",
-      "calendar_days": 3,
-      "price_usd": 1329.0,
-      "carriers": [
-        "China Airlines"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20TPE%202027-01-13%202027-01-15"
-    },
-    {
-      "departure": "2027-03-06",
-      "return": "2027-03-12",
-      "destination": "HND",
-      "calendar_days": 7,
-      "price_usd": 1384.0,
-      "carriers": [
-        "Delta"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20HND%202027-03-06%202027-03-12"
-    },
-    {
-      "departure": "2027-01-22",
-      "return": "2027-01-25",
-      "destination": "BKK",
+      "departure": "2027-01-15",
+      "return": "2027-01-18",
+      "destination": "DEL",
       "calendar_days": 4,
-      "price_usd": 1547.0,
+      "price_usd": 2097.0,
       "carriers": [
-        "Alaska",
-        "Korean Air"
+        "Turkish Airlines"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BKK%202027-01-22%202027-01-25"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DEL%202027-01-15%202027-01-18"
     },
     {
-      "departure": "2027-01-04",
-      "return": "2027-01-11",
-      "destination": "ICN",
-      "calendar_days": 8,
-      "price_usd": 1557.0,
-      "carriers": [
-        "EVA Air"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20ICN%202027-01-04%202027-01-11"
-    },
-    {
-      "departure": "2027-01-04",
-      "return": "2027-01-11",
-      "destination": "ICN",
-      "calendar_days": 8,
-      "price_usd": 1564.0,
-      "carriers": [
-        "Cathay Pacific"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20ICN%202027-01-04%202027-01-11"
-    },
-    {
-      "departure": "2027-01-04",
-      "return": "2027-01-11",
-      "destination": "ICN",
-      "calendar_days": 8,
-      "price_usd": 1644.0,
-      "carriers": [
-        "Alaska"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20ICN%202027-01-04%202027-01-11"
-    },
-    {
-      "departure": "2027-01-04",
-      "return": "2027-01-11",
-      "destination": "ICN",
-      "calendar_days": 8,
-      "price_usd": 1644.0,
-      "carriers": [
-        "Delta"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20ICN%202027-01-04%202027-01-11"
-    },
-    {
-      "departure": "2027-01-04",
-      "return": "2027-01-11",
-      "destination": "ICN",
-      "calendar_days": 8,
-      "price_usd": 1646.0,
-      "carriers": [
-        "Korean Air"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20ICN%202027-01-04%202027-01-11"
-    },
-    {
-      "departure": "2027-01-04",
-      "return": "2027-01-11",
-      "destination": "ICN",
-      "calendar_days": 8,
-      "price_usd": 1646.0,
-      "carriers": [
-        "Korean Air"
-      ],
-      "source": "Google Flights via SerpApi",
-      "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20ICN%202027-01-04%202027-01-11"
-    },
-    {
-      "departure": "2027-01-04",
-      "return": "2027-01-11",
-      "destination": "ICN",
-      "calendar_days": 8,
-      "price_usd": 1651.0,
+      "departure": "2027-01-15",
+      "return": "2027-01-18",
+      "destination": "DEL",
+      "calendar_days": 4,
+      "price_usd": 2105.0,
       "carriers": [
         "Delta",
-        "Korean Air"
+        "KLM"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20ICN%202027-01-04%202027-01-11"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DEL%202027-01-15%202027-01-18"
     },
     {
-      "departure": "2027-02-09",
-      "return": "2027-02-14",
-      "destination": "MNL",
-      "calendar_days": 6,
-      "price_usd": 1708.0,
+      "departure": "2027-01-15",
+      "return": "2027-01-18",
+      "destination": "DEL",
+      "calendar_days": 4,
+      "price_usd": 2230.0,
       "carriers": [
-        "JAL"
+        "Qatar Airways"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20MNL%202027-02-09%202027-02-14"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DEL%202027-01-15%202027-01-18"
     },
     {
-      "departure": "2027-02-09",
-      "return": "2027-02-14",
-      "destination": "MNL",
-      "calendar_days": 6,
-      "price_usd": 2276.0,
+      "departure": "2027-01-15",
+      "return": "2027-01-18",
+      "destination": "DEL",
+      "calendar_days": 4,
+      "price_usd": 2743.0,
+      "carriers": [
+        "Emirates"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DEL%202027-01-15%202027-01-18"
+    },
+    {
+      "departure": "2027-01-15",
+      "return": "2027-01-18",
+      "destination": "DEL",
+      "calendar_days": 4,
+      "price_usd": 2899.0,
+      "carriers": [
+        "Delta",
+        "Virgin Atlantic"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DEL%202027-01-15%202027-01-18"
+    },
+    {
+      "departure": "2027-01-06",
+      "return": "2027-01-08",
+      "destination": "DXB",
+      "calendar_days": 3,
+      "price_usd": 3152.0,
       "carriers": [
         "Air Canada",
-        "Alaska"
+        "Emirates",
+        "Lufthansa"
       ],
       "source": "Google Flights via SerpApi",
       "fare_status": "Indicative; verify full round-trip total",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20MNL%202027-02-09%202027-02-14"
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DXB%202027-01-06%202027-01-08"
+    },
+    {
+      "departure": "2027-01-06",
+      "return": "2027-01-08",
+      "destination": "DXB",
+      "calendar_days": 3,
+      "price_usd": 3242.0,
+      "carriers": [
+        "Emirates"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DXB%202027-01-06%202027-01-08"
+    },
+    {
+      "departure": "2027-01-06",
+      "return": "2027-01-08",
+      "destination": "DXB",
+      "calendar_days": 3,
+      "price_usd": 3760.0,
+      "carriers": [
+        "Alaska",
+        "Emirates"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DXB%202027-01-06%202027-01-08"
+    },
+    {
+      "departure": "2027-01-06",
+      "return": "2027-01-08",
+      "destination": "DXB",
+      "calendar_days": 3,
+      "price_usd": 9528.0,
+      "carriers": [
+        "British Airways"
+      ],
+      "source": "Google Flights via SerpApi",
+      "fare_status": "Indicative; verify full round-trip total",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20DXB%202027-01-06%202027-01-08"
     }
   ],
   "history": [
@@ -962,6 +1407,11 @@
       "date": "2026-12-16",
       "lowest_usd": 832.0,
       "destination": "MNL"
+    },
+    {
+      "date": "2026-12-17",
+      "lowest_usd": 569.0,
+      "destination": "BOG"
     }
   ],
   "lowest_by_destination": {
@@ -979,12 +1429,12 @@
     "SIN": 845.0,
     "MNL": 832.0,
     "SYD": 1071.0,
-    "BOG": 591.0,
+    "BOG": 569.0,
     "DXB": 828.0,
     "SJO": 611.0,
     "GUA": 588.0,
-    "AKL": 939.0,
-    "LIM": 879.0,
+    "AKL": 805.0,
+    "LIM": 859.0,
     "DEL": 979.0,
     "LAX": 178.0,
     "SFO": 145.0,
@@ -1010,12 +1460,44 @@
   },
   "alerts": [
     {
-      "destination": "MNL",
-      "previous_usd": 859.0,
-      "current_usd": 832.0,
-      "departure": "2027-02-09",
-      "return": "2027-02-14",
-      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20MNL%202027-02-09%202027-02-14"
+      "destination": "BOG",
+      "previous_usd": 591.0,
+      "current_usd": 569.0,
+      "departure": "2027-02-02",
+      "return": "2027-02-07",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BOG%202027-02-02%202027-02-07"
+    },
+    {
+      "destination": "BOG",
+      "previous_usd": 591.0,
+      "current_usd": 569.0,
+      "departure": "2027-02-02",
+      "return": "2027-02-07",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20BOG%202027-02-02%202027-02-07"
+    },
+    {
+      "destination": "AKL",
+      "previous_usd": 939.0,
+      "current_usd": 805.0,
+      "departure": "2027-03-08",
+      "return": "2027-03-15",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20AKL%202027-03-08%202027-03-15"
+    },
+    {
+      "destination": "LIM",
+      "previous_usd": 879.0,
+      "current_usd": 859.0,
+      "departure": "2027-01-24",
+      "return": "2027-01-28",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20LIM%202027-01-24%202027-01-28"
+    },
+    {
+      "destination": "AKL",
+      "previous_usd": 939.0,
+      "current_usd": 882.0,
+      "departure": "2027-03-08",
+      "return": "2027-03-15",
+      "search_url": "https://www.google.com/travel/flights?hl=en&q=round%20trip%20SEA%20AKL%202027-03-08%202027-03-15"
     }
   ],
   "note": "Seven rotating destinations checked daily. Google Flights fares are indicative. Verify complete round-trip totals before booking. Other destinations were not checked today."
